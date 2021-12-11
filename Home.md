@@ -24,6 +24,6 @@ picture
 picture  
 ## 3. Android Client(App) Returned picture from Server  
 > * Show the Returned picture(with context that explains the send picture)
-> * According to returned result, choose report to Police or not
+> * According to returned result, choose report to Police or not  
 picture  
 picture  

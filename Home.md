@@ -14,8 +14,10 @@ We made Application (To take picture of fierce dog) and Server (Get the picture 
 ## 1. Android Client(App) Dog in the picture  
 > * Take picture of dog
 > * Send picture to Python server  
-picture  
-picture  
+<img src="https://user-images.githubusercontent.com/73987361/145815414-6214ef24-0984-49f2-b318-41990032b67d.png" width="30%">
+<img src="https://user-images.githubusercontent.com/73987361/145815584-aeef5374-4900-400d-9b40-a803af757e59.png" width="30%">
+<img src="https://user-images.githubusercontent.com/73987361/145815820-838ebfdd-07e6-4376-91f5-8c223e8fc1d4.png" width="30%">  
+
 ## 2. Python Server
 > * Run Origin Yolov3 for input picture
 > * Run Custom Yolov3-tiny for detected dog picture

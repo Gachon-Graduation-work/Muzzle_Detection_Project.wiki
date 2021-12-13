@@ -26,4 +26,4 @@ We made Application (To take picture of fierce dog) and Server (Get the picture 
 ## 3. Android Client(App) Returned picture from Server  
 > * Show the Returned picture(with context that explains the send picture)
 > * According to returned result, choose report to Police or not  
-<img src="https://user-images.githubusercontent.com/73987361/145851332-26fcb31f-f6d6-413d-a625-3efcd0a6bdc3.png" width="30%">  
+> * <img src="https://user-images.githubusercontent.com/73987361/145851332-26fcb31f-f6d6-413d-a625-3efcd0a6bdc3.png" width="30%">  

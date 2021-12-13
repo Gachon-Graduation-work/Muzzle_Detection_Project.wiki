@@ -22,10 +22,8 @@ We made Application (To take picture of fierce dog) and Server (Get the picture 
 > * Run Origin Yolov3 for input picture
 > * Run Custom Yolov3-tiny for detected dog picture
 > * Run Custom ResNet50 Classifier to determine No-muzzle dog picture  
-picture  
-picture  
+![python](https://user-images.githubusercontent.com/73987361/145851320-17bf6f6b-2897-4df0-8117-3af398c7e118.png)  
 ## 3. Android Client(App) Returned picture from Server  
 > * Show the Returned picture(with context that explains the send picture)
 > * According to returned result, choose report to Police or not  
-picture  
-picture  
+<img src="https://user-images.githubusercontent.com/73987361/145851332-26fcb31f-f6d6-413d-a625-3efcd0a6bdc3.png" width="30%">  

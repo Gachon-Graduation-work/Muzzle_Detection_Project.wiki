@@ -1,7 +1,7 @@
 # **Muzzle Detection & Classify Fierce Dog**
 
 ## Graduation Project  
-video link:  
+video link: https://youtu.be/g9tnNAIi1V0
 
 ***
 ## Abstract  

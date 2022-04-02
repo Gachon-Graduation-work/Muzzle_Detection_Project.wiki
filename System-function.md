@@ -15,7 +15,7 @@ In order to create a classification model for fierce dogs, we retrained resnet50
 
 ![image](https://user-images.githubusercontent.com/73570623/161386247-3c6e62f6-71bd-443c-8486-a48875445ea9.png)
 
-we trained resnet using two classes, Fierce dog and Non fierce dog. And we were able to get a higher level of accuracy than when we were trained in six classes: five fierce dogs and not fierce dogs.
+we trained resnet using two classes, Fierce dog and Non fierce dog. And we were able to get a higher level of accuracy than when we were trained in six classes: five fierce dogs and non fierce dogs.
 
 ![image](https://user-images.githubusercontent.com/73570623/161386257-b39c4f2a-c5df-4530-b183-494b6b8c88de.png)
 

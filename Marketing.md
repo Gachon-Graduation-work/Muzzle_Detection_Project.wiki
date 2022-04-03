@@ -35,7 +35,7 @@ There are so many people living in apartments in Korea that it is called an apar
 * Be helped when trying to determine whether a dog is a fierce dog  
 
 ## 3. Expandable Market Areas  
-#### A few variations of the technology we've used for our project will enable us not only to detect fierce dogs, but also to use them in many different ways.  
+**A few variations of the technology we've used for our project will enable us not only to detect fierce dogs, but also to use them in many different ways.**  
 ### Detection of natural monuments  
 ![천연기념물](https://user-images.githubusercontent.com/73987361/161432820-0cf5acba-8e07-4d2b-9f19-6328f0da0272.png)  
 There are many natural monument animals in Korea. Since these natural monuments cannot be investigated recklessly, ecosystem surveys are being conducted in a way that not only natural monuments but also videos of other animals are stored by installing CCTVs to record them whenever movements are detected. However, if our project technology is used, it will be possible to change it so that only videos of certain natural monuments that we want to record can be recorded. This will result in several positive results, such as **extending the time when the CCTV can operate** and **reducing the processing time of unnecessary videos**.  

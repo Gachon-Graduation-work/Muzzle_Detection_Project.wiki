@@ -4,7 +4,7 @@ We used open source [YoloV3](https://pjreddie.com/darknet/yolo/) to implement do
 
 The Detecting Dog & Muzzle function is performed through this process.
 1. Use the dog class in yolo to detect the dog.
-2. If there is a puzzle, draw a boundary box.
+2. If there is a muzzle, draw a boundary box.
 3. And write dog and muzzle information in the picture and send the image to the server.
 
 ![image](https://user-images.githubusercontent.com/73570623/161385612-66f33ca6-678e-46c3-a3a1-efdcdc62ec05.png)

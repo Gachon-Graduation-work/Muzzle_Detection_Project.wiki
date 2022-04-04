@@ -9,7 +9,7 @@
 * Detected dog and muzzle image 
 > from Classify 
 * classified dog image <br/>
-## **Detect dog and muzzle, and classify fierce dog or not**
+## **Detect and classify**
 * Detect dog and muzzle using yolo
 * When the dog is not on muzzle, then classify the dog is fierce dog on not
 ## **Send**
@@ -20,6 +20,6 @@
 
 ***
 # **Diagram**
-## Activity Diagram
+Activity Diagram  
 ![activity_diagram](https://user-images.githubusercontent.com/76094649/161428105-2596c104-b494-44c4-8fbb-c7a9809c022b.PNG)
 

@@ -1,6 +1,8 @@
 Motivation
 ---
-![motivation](https://user-images.githubusercontent.com/73987361/161386398-86f4abe4-3019-4c22-baa6-90fdf5939e99.png)  
+<img src="https://user-images.githubusercontent.com/73987361/161553411-466d6a4e-adcb-47a9-b4ec-ac8be44fa0cb.png" width="350" height="300"/>
+<img src="https://user-images.githubusercontent.com/73987361/161553692-88ccbc5c-9222-4e90-9cb8-05f1bed63f96.png" width="300" height="300"/>
+
 In recent years, various dog bites have occurred. Such dog bites occur frequently, reaching an average of 2030 cases per year. Although there are laws related to such dog bites, it was judged that the currently enforced laws were ineffective regulations because they were not suitable for accident prevention.
 
 So we implemented this project to solve these problems.

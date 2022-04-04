@@ -1,6 +1,8 @@
 ## Detecting Dog & Muzzle
 
 ### YoloV3
+<img src = "https://user-images.githubusercontent.com/73570623/161543557-de9dfad3-a0d6-4194-92d8-fe7d4e36a396.png" width="200px">
+
 We used open source [YoloV3](https://pjreddie.com/darknet/yolo/) to implement dog and muzzle detection. Yolo is an object recognition model that is fast and has an existing dog class, so we decided to use it because it is suitable for our project.
 
 The Detecting Dog & Muzzle function is performed through this process.

@@ -10,7 +10,7 @@ We have decided to proceed with a project on cases where fierce dogs do not wear
 We made Application (To take picture of fierce dog) and Server (Get the picture from Application and run deep learning models we trained) for this project. If person who use this app, take a picture of fierce dog without muzzle, (s)he will get a result information if dog is fierce dog or not and if it is fierce dog, then info of muzzle or not will returned too. Based on there information, our final goal is to allow a fierce dog without a muzzle to report to the police if it is determined that it is in the picture user takes.
 
 ***
-## Demo  
+# Demo  
 ## 1. Android Client(App) Dog in the picture  
 > * Take picture of dog
 > * Send picture to Python server  

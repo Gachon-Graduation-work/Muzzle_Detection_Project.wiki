@@ -1,10 +1,9 @@
-# System Architecture 
 # **Architecture**
 ![architecture](https://user-images.githubusercontent.com/76094649/161427682-27f6d975-0bfb-46ff-abd3-b4d0d85317d1.png)
 
 ***
 
-### **Python server receives image & detect dog and muzzle, classify fierce dog or not & sends it to application** <br/> 
+**Python server receives image & detect dog and muzzle, classify fierce dog or not & sends it to application** <br/> 
 ## **Receive** 
 > from Detection
 * Detected dog and muzzle image 

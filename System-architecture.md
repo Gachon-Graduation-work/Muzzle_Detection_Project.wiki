@@ -11,7 +11,7 @@
 * classified dog image <br/>
 ## **Detect and classify**
 * Detect dog and muzzle using yolo
-* When the dog is not on muzzle, then classify the dog is fierce dog on not
+* When the dog is not on muzzle, then classify the dog is fierce dog or not
 ## **Send**
 > to application
 * Detected and classified dog image

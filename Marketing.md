@@ -1,10 +1,14 @@
 Market analysis
 ===
-![개](https://user-images.githubusercontent.com/73987361/161430166-92e9a3dd-75c0-478d-bf6b-8b071a84b009.png)  
+<img src="https://user-images.githubusercontent.com/73987361/161543290-688f8a01-bf2d-44f6-b608-95af8fe5d318.png" width="300" height="250"/>
+<img src="https://user-images.githubusercontent.com/73987361/161543534-e0848190-5c62-4f40-8cad-67c12a88dd44.png" width="300" height="250"/>
+
 ### Dog-related Market Size  
-!<img src="https://user-images.githubusercontent.com/73987361/161430484-1ab4a9a1-2fc7-4b6c-9942-a11d28286443.png" width="250" height="300"/>
-!<img src="https://user-images.githubusercontent.com/73987361/161430791-53b130d0-461e-4c56-b751-6583b14f0f49.png" 
- width="500" height="300"/>  
+<img src="https://user-images.githubusercontent.com/73987361/161430484-1ab4a9a1-2fc7-4b6c-9942-a11d28286443.png" width="250" height="300"/>
+<img src="https://user-images.githubusercontent.com/73987361/161430791-53b130d0-461e-4c56-b751-6583b14f0f49.png" width="500" height="300"/>
+
+***
+
 * The pet-related market is growing rapidly around the world.  
 * As of 2017, **the number of households with pets** in Korea **exceeded 28%**, reaching **one-third** of all households.  
 * With the recent low birth rate, aging population, and the expansion of single-person households, the number of consumers who spend time raising pets instead of children and investing in pets and cats is expected to gradually increase  

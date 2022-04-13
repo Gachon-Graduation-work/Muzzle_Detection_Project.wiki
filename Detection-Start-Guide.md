@@ -47,7 +47,7 @@ After OpenCV module import:
 
 ## 3. How detection works
 
-## 1. Dog detection
+# 1. Dog detection
 
 **a) Load Network**
 ```
@@ -58,7 +58,7 @@ test
 test
 ```
 
-## 2. Muzzle detection
+# 2. Muzzle detection
 
 **a) Load Network**
 ```

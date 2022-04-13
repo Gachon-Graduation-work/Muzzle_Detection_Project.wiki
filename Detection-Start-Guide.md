@@ -1,4 +1,4 @@
-# Android Object Detection - OpenCV and YOLO
+# Object Detection - OpenCV and YOLO
 
 <img src = "https://user-images.githubusercontent.com/73570623/161543557-de9dfad3-a0d6-4194-92d8-fe7d4e36a396.png" width="200px">
 <img src = "https://user-images.githubusercontent.com/73570623/163126557-ba0546ae-9c12-47f0-8c5a-119e0b01c775.png" width="200px">
@@ -7,27 +7,29 @@ Author: Matteo Medioli
 
 YOLO: https://pjreddie.com/darknet/yolo/
 
-## 1. Import OpenCV Module in AndroidStudio
+## 1. How to use YOLO with Opencv
+Let’s start by importing the libraries Opencv and numpy and then we load the algorythm.
 
-1. Dowload OpenCV SDK from https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-sdk.zip/download
-2. Clone this project.
-3. Open Android Studio and import this project.
-4. Build project.
-5. From AndroidStudio top-menù select **New -> Import Module** and select your path to OpenCV sdk folder (i.e /where_opencv_saved/OpenCV-android-sdk/sdk) and rename module as OpenCV.
-6. After load OpenCV module, re-build project.
+We import the classes:
+```python
+import cv2
+import numpy as np
+```
+We load the algorythm. The run the algorythm we need three files:
 
-## 2. Add OpenCV dependecies to your application
+* **Weight file**: it’s the trained model, the core of the algorythm to detect the objects.
 
-After OpenCV module import:
+* **Cfg file**: it’s the configuration file, where there are all the settings of the algorythm.
 
-1. From AndroidStudio top-menù select File -> Project Structure
-2. Navigate to Dependencies and click on app. On the right panel there's a plus button + for add Dependency. Click on it and choose Module Dependecy.
-3. Select OpenCV module loaded before.
-4. Click Ok and Apply changes.
-5. Build project.
+* **Name files**: contains the name of the objects that the algorythm can detect.
 
-## 3. How to detect Dog and Muzzle
-1. Run smartphone application.
-2. Take a picture of the dog with the camera
-3. Then, the app sends a picture to server and the photo with the bounding box will be returned to the app
+reference : https://pysource.com/2019/06/27/yolo-object-detection-using-opencv-with-python/
+
+## 2. How to detect Dog and Muzzle
+1. Run python server
+2. When a client takes a picture, the picture is sent to the server
+3. Detect dogs and muzzles
+3. Then, the photo with the bounding box will be returned to the client
 <img src = "https://user-images.githubusercontent.com/73570623/163166939-3b8a0237-5074-4afa-abda-68a319594c27.png" width="600px">
+
+

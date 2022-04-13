@@ -29,7 +29,7 @@ https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-
 6. After load OpenCV module, re-build project.
 ```
 
-# 2. Add OpenCV dependecies to your application
+## 2. Add OpenCV dependecies to your application
 
 After OpenCV module import:
 ```
@@ -45,7 +45,7 @@ After OpenCV module import:
 4. Click Ok and Apply changes & Build project.
 ```
 
-# 3. How detection works
+## 3. How detection works
 
 ## 1. Dog detection
 
@@ -68,3 +68,4 @@ test
 ```
 test
 ```
+## 4. How to detect properly

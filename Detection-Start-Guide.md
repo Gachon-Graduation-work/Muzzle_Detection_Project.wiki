@@ -30,5 +30,4 @@ After OpenCV module import:
 1. Run smartphone application.
 2. Take a picture of the dog with the camera
 3. Then, the app sends a picture to server and the photo with the bounding box will be returned to the app
-![image](https://user-images.githubusercontent.com/73570623/163166547-dd9a576d-7747-43e6-800c-c27db885622b.png)
-
+<img src = "https://user-images.githubusercontent.com/73570623/163166939-3b8a0237-5074-4afa-abda-68a319594c27.png" width="600px">

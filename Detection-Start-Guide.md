@@ -8,6 +8,7 @@ Author: Matteo Medioli
 YOLO: https://pjreddie.com/darknet/yolo/
 
 ## 1. Import OpenCV Module in AndroidStudio
+
 ```
 1. Install Android Studio on your computer.
 ```
@@ -27,7 +28,9 @@ https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-
 ```
 6. After load OpenCV module, re-build project.
 ```
+
 # 2. Add OpenCV dependecies to your application
+
 After OpenCV module import:
 ```
 1. From AndroidStudio top-menù select File -> Project Structure
@@ -41,8 +44,27 @@ After OpenCV module import:
 ```
 4. Click Ok and Apply changes & Build project.
 ```
+
 # 3. How detection works
+
 ## 1. Dog detection
+
+**a) Load Network**
+```
+test
+```
+**b) Draw bounding-box and labelling**
+```
+test
+```
+
 ## 2. Muzzle detection
 
-# 4. How to detect properly
+**a) Load Network**
+```
+test
+```
+**b) Draw bounding-box and labelling**
+```
+test
+```

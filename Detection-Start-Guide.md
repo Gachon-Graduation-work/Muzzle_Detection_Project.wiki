@@ -26,7 +26,7 @@ After OpenCV module import:
 4. Click Ok and Apply changes.
 5. Build project.
 
-## 3. How to detect properly
+## 3. How to detect Dog and Muzzle
 1. Run smartphone application.
 2. Take a picture of the dog with the camera
 3. Then, the app sends a picture to server and the photo with the bounding box will be returned to the app

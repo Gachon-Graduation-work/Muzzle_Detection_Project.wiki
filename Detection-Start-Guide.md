@@ -9,63 +9,26 @@ YOLO: https://pjreddie.com/darknet/yolo/
 
 ## 1. Import OpenCV Module in AndroidStudio
 
-```
-1. Install Android Studio on your computer.
-```
-```
-2. Prepare Android device to run application.
-```
-```
-3. Dowload OpenCV SDK from here
-```
-https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-sdk.zip/download
-```
-4. Open Android Studio and import this project & build.
-```
-```
-5. From AndroidStudio top-menù select New -> Import Module and select your path to OpenCV sdk folder (i.e /where_opencv_saved/OpenCV-android-sdk/sdk) and rename module as OpenCV.
-```
-```
+1. Dowload OpenCV SDK from https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-sdk.zip/download
+2. Clone this project.
+3. Open Android Studio and import this project.
+4. Build project.
+5. From AndroidStudio top-menù select **New -> Import Module** and select your path to OpenCV sdk folder (i.e /where_opencv_saved/OpenCV-android-sdk/sdk) and rename module as OpenCV.
 6. After load OpenCV module, re-build project.
-```
 
 ## 2. Add OpenCV dependecies to your application
 
 After OpenCV module import:
-```
+
 1. From AndroidStudio top-menù select File -> Project Structure
-```
-```
 2. Navigate to Dependencies and click on app. On the right panel there's a plus button + for add Dependency. Click on it and choose Module Dependecy.
-```
-```
 3. Select OpenCV module loaded before.
-```
-```
-4. Click Ok and Apply changes & Build project.
-```
+4. Click Ok and Apply changes.
+5. Build project.
 
-## 3. How detection works
+## 3. How to detect properly
+1. Run smartphone application.
+2. Take a picture of the dog with the camera
+3. Then, the app sends a picture to server and the photo with the bounding box will be returned to the app
+![image](https://user-images.githubusercontent.com/73570623/163166547-dd9a576d-7747-43e6-800c-c27db885622b.png)
 
-### 1. Dog detection
-
-**a) Load Network**
-```
-test
-```
-**b) Draw bounding-box and labelling**
-```
-test
-```
-
-### 2. Muzzle detection
-
-**a) Load Network**
-```
-test
-```
-**b) Draw bounding-box and labelling**
-```
-test
-```
-## 4. How to detect properly

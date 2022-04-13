@@ -26,10 +26,19 @@ We load the algorythm. The run the algorythm we need three files:
 reference : https://pysource.com/2019/06/27/yolo-object-detection-using-opencv-with-python/
 
 ## 2. How to detect Dog and Muzzle
+```
 1. Run python server
+```
+```
 2. When a client takes a picture, the picture is sent to the server
+```
+```
 3. Detect dogs and muzzles
+```
+```
 3. Then, the photo with the bounding box will be returned to the client
+```
+
 <img src = "https://user-images.githubusercontent.com/73570623/163166939-3b8a0237-5074-4afa-abda-68a319594c27.png" width="600px">
 
 

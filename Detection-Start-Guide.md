@@ -12,11 +12,37 @@ YOLO: https://pjreddie.com/darknet/yolo/
 1. Install Android Studio on your computer.
 ```
 ```
-1. Install Android Studio on your computer.
+2. Prepare Android device to run application.
 ```
 ```
-1. Install Android Studio on your computer.
+3. Dowload OpenCV SDK from here
+```
+https://sourceforge.net/projects/opencvlibrary/files/4.1.0/opencv-4.1.0-android-sdk.zip/download
+```
+4. Open Android Studio and import this project & build.
 ```
 ```
-1. Install Android Studio on your computer.
+5. From AndroidStudio top-menù select New -> Import Module and select your path to OpenCV sdk folder (i.e /where_opencv_saved/OpenCV-android-sdk/sdk) and rename module as OpenCV.
 ```
+```
+6. After load OpenCV module, re-build project.
+```
+# 2. Add OpenCV dependecies to your application
+After OpenCV module import:
+```
+1. From AndroidStudio top-menù select File -> Project Structure
+```
+```
+2. Navigate to Dependencies and click on app. On the right panel there's a plus button + for add Dependency. Click on it and choose Module Dependecy.
+```
+```
+3. Select OpenCV module loaded before.
+```
+```
+4. Click Ok and Apply changes & Build project.
+```
+# 3. How detection works
+## 1. Dog detection
+## 2. Muzzle detection
+
+# 4. How to detect properly

@@ -28,13 +28,13 @@ There are so many people living in apartments in Korea that it is called an apar
 ## 2. Target Client
 ### Goverment  
 ![정부](https://user-images.githubusercontent.com/73987361/161432479-28eb188d-2ece-4e4c-a1e9-7ea694fdb8d0.png)  
-#### Expectation effectiveness  
+**Expectation effectiveness**  
 * Building a Safe Dog Culture Society  
 * Avoid social problems caused by dog bites  
 
 ### Individual 
 ![개인](https://user-images.githubusercontent.com/73987361/161432521-599e4552-4031-4417-9f15-90cb1ef35780.png)  
-#### Expectation effectiveness  
+**Expectation effectiveness**  
 * Can feel safe about yourself, your family, and your dog  
 * Be helped when trying to determine whether a dog is a fierce dog  
 

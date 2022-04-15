@@ -5,6 +5,7 @@ _**At this time, communication between the Server and Client proceeds after the 
 
 ***
 Server receive   
-<br>_**From Muzzle Detection Application, photo taken by user is sent to Server.**_
-<br>Server send
+_**From Muzzle Detection Application, photo taken by user is sent to Server.**_<br>
+
+Server send
 <br>_**To Muzzle Detection Application, the final analysis completed photo will be sent to the Client.**_

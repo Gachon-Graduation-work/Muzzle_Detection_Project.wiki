@@ -38,6 +38,12 @@ There are so many people living in apartments in Korea that it is called an apar
 * Can feel safe about yourself, your family, and your dog  
 * Be helped when trying to determine whether a dog is a fierce dog  
 
+SWOT
+===
+
+![image](https://user-images.githubusercontent.com/73987361/163585104-547ddfcb-84d3-4877-9fb5-bc53fb63ed14.png)
+
+
 Expandable Market Areas
 ===
 

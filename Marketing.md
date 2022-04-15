@@ -38,7 +38,9 @@ There are so many people living in apartments in Korea that it is called an apar
 * Can feel safe about yourself, your family, and your dog  
 * Be helped when trying to determine whether a dog is a fierce dog  
 
-## 3. Expandable Market Areas  
+Expandable Market Areas
+===
+
 **A few variations of the technology we've used for our project will enable us not only to detect fierce dogs, but also to use them in many different ways.**  
 ### Detection of natural monuments  
 ![천연기념물](https://user-images.githubusercontent.com/73987361/161432820-0cf5acba-8e07-4d2b-9f19-6328f0da0272.png)  

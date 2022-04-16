@@ -15,7 +15,7 @@ The Detecting Dog & Muzzle function is performed through this process.
 ![image](https://user-images.githubusercontent.com/73570623/161385612-66f33ca6-678e-46c3-a3a1-efdcdc62ec05.png)
 
 ## Fierce Dog Classification
-### Resnet
+### ResNET
 In order to create a classification model for fierce dogs, we retrained resnet50. We thought Resnet was already a well-learned model. Therefore, we implemented the function by retraining only the fully connected layer among the three methods of transfer learning.  
 ![image](https://user-images.githubusercontent.com/73987361/161541848-ca4387ab-5e9a-4549-9462-f7b16f8ceb8b.png)
 ![image](https://user-images.githubusercontent.com/73570623/161386247-3c6e62f6-71bd-443c-8486-a48875445ea9.png)

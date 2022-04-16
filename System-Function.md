@@ -14,6 +14,8 @@ The Detecting Dog & Muzzle function is performed through this process.
 
 ![image](https://user-images.githubusercontent.com/73570623/161385612-66f33ca6-678e-46c3-a3a1-efdcdc62ec05.png)
 
+OpenCV is used to retrieve and store photos.
+
 ## Fierce Dog Classification
 ### ResNET
 In order to create a classification model for fierce dogs, we retrained resnet50. We thought Resnet was already a well-learned model. Therefore, we implemented the function by retraining only the fully connected layer among the three methods of transfer learning.  

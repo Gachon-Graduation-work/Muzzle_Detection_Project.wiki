@@ -14,7 +14,7 @@ The Detecting Dog & Muzzle function is performed through this process.
 
 ![image](https://user-images.githubusercontent.com/73570623/161385612-66f33ca6-678e-46c3-a3a1-efdcdc62ec05.png)
 
-OpenCV is used to retrieve and store photos.
+OpenCV is used to open and save photos.
 
 ## Fierce Dog Classification
 ### ResNET

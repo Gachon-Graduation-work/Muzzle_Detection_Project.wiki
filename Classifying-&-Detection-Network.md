@@ -1,4 +1,4 @@
-## Connect with Client- Socket setting
+## Connect with Client-Socket setting
 This is a connection operation for socket communication with the clients - Muzzle Detection Application.
 
 _**At this time, communication between the Server and Client proceeds after the imaged is converted into byte.**_

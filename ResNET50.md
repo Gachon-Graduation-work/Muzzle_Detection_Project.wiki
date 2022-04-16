@@ -1,4 +1,4 @@
-# Resnet50
+# ResNET50
 ![resnet50](https://user-images.githubusercontent.com/76094649/163580481-e3159abc-76f0-4f8d-baa7-c57cfd718943.PNG)
 
 

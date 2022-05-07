@@ -1,4 +1,8 @@
 # Function
+<img src = "https://user-images.githubusercontent.com/73570623/167244988-fef23769-9bdc-4149-95e3-75a33a6df77d.png" height="200px">
+<img src = "https://user-images.githubusercontent.com/73570623/167244992-a8e49609-e194-4475-9ec9-083714b4f511.png" height="200px">
+
+
 ## private void openGallery()
 **function for when user press Gallery button on our App to select image from Gallery of Phone.**
 * parameter: None

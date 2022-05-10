@@ -30,7 +30,7 @@ def load_img(path):
 def post_pocess(img, outputs, conf):
 ```
 **function which finds muzzle from dog images.**
-* parameter: image of dog, result of YoloV3 network model we made, confidence.
+* parameter: image of dog, result of YoloV3 network model that we made, confidence.
 * return: result of analysis of dog images.
 
 ## load_image3()

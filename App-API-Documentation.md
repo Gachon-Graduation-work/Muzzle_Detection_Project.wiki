@@ -22,14 +22,45 @@
 # Networking
 
 ## connect and get image
-![image](https://user-images.githubusercontent.com/73570623/167244094-fd656b18-2f80-4f92-bc2c-683b18726564.png)
-
+```
+public void run() {
+try {
+    socket = new Socket(SERVER_IP, 8080);
+    try {
+        dis = new DataInputStream(socket.getInputStream());
+        dos = new DataOutputStream(socket.getOutputStream());
+        bos = new ByteArrayOutputStream();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+```
 ## change image to byte and send to Server
-![image](https://user-images.githubusercontent.com/73570623/167244100-e40990e3-6ce3-4c14-97dc-1a1cc595392d.png)
-
+```
+try {
+    img.compress(Bitmap.CompressFormat.JPEG, 100, bos);
+    bos.flush();
+    byte[] array = bos.toByteArray();
+    dos.writeInt(array.length);
+    dos.write(array);
+    dos.flush();
+```
 ## get result image from Server and save it as complete_picture.jpg'
-![image](https://user-images.githubusercontent.com/73570623/167244104-a393404b-0c0e-4d18-b294-2a784b62b27b.png)
+```
+dis = new DataInputStream(socket.getInputStream());
+File f = new File(getFilesDir(), "complete_picture.jpg");
+FileOutputStream output = new FileOutputStream(f);
+bos2 = new BufferedOutputStream(output);
 
+int readdata = 0;
+byte[] buf = new byte[1024];
+
+while((readdata = dis.read(buf)) != -1) {
+    bos2.write(buf, 0, readdata);
+    bos2.flush();
+}
+
+mHandler.post(showUpdate);
+```
 
 
 

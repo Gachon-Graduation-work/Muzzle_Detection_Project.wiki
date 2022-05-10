@@ -22,7 +22,7 @@
 # Networking
 
 ## connect and get image
-```
+```java
 public void run() {
 try {
     socket = new Socket(SERVER_IP, 8080);
@@ -35,7 +35,7 @@ try {
         }
 ```
 ## change image to byte and send to Server
-```
+```java
 try {
     img.compress(Bitmap.CompressFormat.JPEG, 100, bos);
     bos.flush();
@@ -45,7 +45,7 @@ try {
     dos.flush();
 ```
 ## get result image from Server and save it as complete_picture.jpg'
-```
+```java
 dis = new DataInputStream(socket.getInputStream());
 File f = new File(getFilesDir(), "complete_picture.jpg");
 FileOutputStream output = new FileOutputStream(f);
